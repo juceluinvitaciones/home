@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jucelú Invitaciones | Invitaciones digitales personalizadas</title>
+<meta name="description" content="Invitaciones digitales hechas a medida para quinces, bodas y cumpleaños: imagen, video, PDF interactivo y página web.">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#0f4d3a;--hoja:#1f7a55;--menta:#e8f3ec;--oro:#d8b25a;--tinta:#14251e;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--blanco)}
+h1,h2,h3,.marca span{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.2}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem;color:var(--verde)}
+a{color:inherit}
+.ancho{max-width:1080px;margin:auto;padding:0 1.25rem}
+header{background:var(--verde);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:1rem;padding-bottom:1rem}
+.marca{display:flex;align-items:center;text-decoration:none;font-size:1.6rem}
+.marca img{height:56px}
+nav ul{display:flex;gap:1.2rem;list-style:none}
+nav ul a{text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding-top:3rem;padding-bottom:4.5rem}
+h1{font-size:clamp(2.3rem,6vw,4rem);margin-bottom:1.2rem}
+.btn{display:inline-block;background:var(--oro);color:var(--tinta);font-weight:800;text-decoration:none;padding:.85rem 1.5rem;border-radius:99px;margin:1.5rem .6rem 0 0;border:2px solid var(--oro)}
+.btn.borde{background:transparent;color:inherit;border-color:currentColor}
+.tarjeta{background:var(--menta);color:var(--verde);text-align:center;padding:2.5rem 1.5rem;border-radius:180px 180px 16px 16px;outline:2px solid var(--oro);outline-offset:10px;max-width:340px;width:100%;margin:auto}
+.tarjeta h3{font-size:2.3rem;margin:.6rem 0;overflow-wrap:anywhere}
+.probar{display:grid;gap:.5rem;max-width:340px;margin:1.8rem auto 0}
+input,select{font:inherit;padding:.65rem .9rem;border-radius:10px;border:0;width:100%}
+section{padding:4.5rem 0}
+.formatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:2rem}
+.formato{border:1px solid #cfe2d6;border-radius:16px;padding:1.5rem;display:flex;flex-direction:column}
+.formato h3{font-size:1.5rem}
+.precio{font-size:1.8rem;font-weight:800;color:var(--hoja);margin:auto 0 .5rem;padding-top:1rem}
+.formato.top{background:var(--verde);color:#fff;border-color:var(--verde)}
+.formato.top .precio{color:var(--oro)}
+.formato a{font-weight:600}
+.menta{background:var(--menta)}
+ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;padding-left:1.2rem;margin-top:2rem}
+li::marker{color:var(--hoja);font-weight:800}
+details{border-bottom:1px solid #cfe2d6;padding:1rem 0;max-width:750px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:.5rem}
+footer{background:var(--verde);color:#fff;padding:3.5rem 0;text-align:center}
+footer h2{color:#fff}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="ancho">
+  <!-- LOGO: subí tu archivo como logo.png junto a este index.html -->
+  <a class="marca" href="#"><img src="logo.png" alt="Jucelú Invitaciones" onerror="this.outerHTML='<span>Jucelú Invitaciones</span>'"></a>
+  <ul><li><a href="#formatos">Precios</a></li><li><a href="#proceso">Cómo trabajamos</a></li><li><a href="#dudas">Preguntas</a></li></ul>
+</nav>
+<div class="ancho hero">
+  <div>
+    <h1>Tu fiesta empieza cuando llega la invitación</h1>
+    <p>Diseñamos invitaciones digitales desde cero para quinces, bodas, cumpleaños y todo lo que quieras celebrar. Sin plantillas: la tuya es única.</p>
+    <a class="btn" id="pedir" href="https://wa.me/5492646214176">Pedir la mía por WhatsApp</a>
+    <a class="btn borde" href="#formatos">Ver precios</a>
+  </div>
+  <div>
+    <div class="tarjeta" aria-live="polite">
+      <p id="vTipo">Mis quince años</p>
+      <h3 id="vNombre">Sofía</h3>
+      <p>Te espero para celebrar<br>Sábado 21:00 hs</p>
+    </div>
+    <div class="probar">
+      <label for="nombre">Probá con tu nombre</label>
+      <input id="nombre" maxlength="30" placeholder="Escribí el nombre">
+      <select id="tipo" aria-label="Tipo de evento"><option>Mis quince años</option><option>Nuestra boda</option><option>Mi cumpleaños</option><option>Mi bautismo</option></select>
+    </div>
+  </div>
+</div>
+</header>
+
+<main>
+<section id="formatos" class="ancho">
+  <h2>Elegí tu formato</h2>
+  <p>Con una sola compra la enviás a todos los invitados que quieras.</p>
+  <div class="formatos">
+    <article class="formato"><h3>Imagen</h3><p>Una pieza clara y bonita con los datos esenciales del evento.</p><p class="precio">$13.000</p><a href="https://drive.google.com/file/d/1A_TXGe2r39z6jPqDCQhQ8I_Z5R-cj-jd/view" target="_blank" rel="noopener">Ver ejemplo</a></article>
+    <article class="formato"><h3>Video</h3><p>Animación y música para anunciar la fiesta con emoción.</p><p class="precio">$19.000</p><a href="https://drive.google.com/file/d/1vr50-aRZbiVtwlZc4TacMlNvmxMroJnR/view" target="_blank" rel="noopener">Ver ejemplo</a></article>
+    <article class="formato"><h3>PDF interactivo</h3><p>Con botones para confirmar asistencia, ver la ubicación, sugerir canciones y datos para regalos.</p><p class="precio">$21.000</p><a href="https://drive.google.com/file/d/1fIHhN9vo4-B0kWqkyRPLEZRF1oyV_xJP/view" target="_blank" rel="noopener">Ver ejemplo</a></article>
+    <article class="formato top"><h3>Página web</h3><p>La experiencia completa: música, animaciones, mapa, confirmación de asistencia y fotos. Te regalamos además la versión PDF o video.</p><p class="precio">$24.000</p><a href="https://sites.google.com/view/ejemploinvitacionwebjuli/" target="_blank" rel="noopener">Ver ejemplo</a></article>
+  </div>
+</section>
+
+<section id="proceso" class="menta">
+  <div class="ancho">
+    <h2>De tu idea a tu invitación</h2>
+    <ol>
+      <li><strong>Contanos tu fiesta.</strong> Nombre, fecha, lugar, temática y todo lo que imaginás.</li>
+      <li><strong>Reservá con el 50%.</strong> Con la seña empezamos a diseñar.</li>
+      <li><strong>Revisala.</strong> Pedí los cambios de textos o fotos que necesites.</li>
+      <li><strong>Compartila.</strong> La recibís en 48 a 72 horas hábiles, lista para enviar.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="dudas" class="ancho">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Qué puedo personalizar?</summary><p>Textos, tipografías, colores y fotos. Los botones interactivos están en PDF y web, y la música en video y web.</p></details>
+  <details><summary>¿Cuántos cambios puedo pedir?</summary><p>Los cambios de textos y fotos durante la revisión son ilimitados.</p></details>
+  <details><summary>¿Cuántas veces la puedo enviar?</summary><p>Todas las que quieras. También podemos personalizarla con el nombre de cada invitado y la cantidad de pases.</p></details>
+  <details><summary>¿Cuánto tiempo queda disponible?</summary><p>Los formatos PDF y video son tuyos para siempre. La página web permanece en línea hasta un mes después del evento.</p></details>
+</section>
+</main>
+
+<footer>
+  <div class="ancho">
+    <h2>¿Ya tenés fecha?</h2>
+    <p>Escribinos y empezamos a diseñar tu invitación.</p>
+    <a class="btn" href="https://wa.me/5492646214176?text=%C2%A1Hola!%20Quiero%20informaci%C3%B3n%20sobre%20las%20invitaciones%20digitales">Escribir por WhatsApp</a>
+    <a class="btn borde" href="https://www.instagram.com/jucelu.invitaciones" target="_blank" rel="noopener">Ver Instagram</a>
+  </div>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+function actualizar(){
+  const n=$('nombre').value.trim(), t=$('tipo').value;
+  $('vNombre').textContent=n||'Sofía';
+  $('vTipo').textContent=t;
+  const msg='¡Hola! Quiero una invitación para "'+t+'"'+(n?' a nombre de '+n:'');
+  $('pedir').href='https://wa.me/5492646214176?text='+encodeURIComponent(msg);
+}
+$('nombre').addEventListener('input',actualizar);
+$('tipo').addEventListener('change',actualizar);
+actualizar();
+</script>
+</body>
+</html>
